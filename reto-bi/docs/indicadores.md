@@ -1,0 +1,9 @@
+# Diccionario de Indicadores Clave de Desempeño (KPI)
+
+| KPI | Significado | Fórmula y Unidad | Granularidad y Filtros | Referencia y Dirección | Interpretación, Responsable y Acción |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Entidades Evaluadas** | Cantidad de países analizados en la vista actual | `COUNT(DISTINCT country_key)` (países) | Nivel país; responde a escenario y filtros OLAP | Ref.: 6 países en escenario base; dirección neutral | Mide cobertura de oferta evaluada. Responsable: Analista BI. Acción: revisar filtros si cae a 0. |
+| **Países Priorizados** | Destinos que cumplen ambas condiciones de selección | `SUM(CASE WHEN decision = 'PRIORITARIO' THEN 1 ELSE 0 END)` (países) | Nivel país; responde a filtros y simulador | Ref.: 3 países en escenario base; mayor amplía opciones | Indica destinos elegibles para becas. Responsable: Coordinador Académico. Acción: asignar cupos. |
+| **Tasa de Priorización** | Porcentaje de países evaluados que resultan priorizados | `(priorizados / NULLIF(evaluadas, 0)) * 100` (`%`) | Vista agregada filtrada; responde a filtros y simulador | Ref.: 50.0% en base; dirección contextual | Mide selectividad de la regla. Responsable: Comité de Becas. Acción: calibrar umbrales en simulador. |
+| **Índice de Prioridad Medio** | Promedio del puntaje compuesto de calidad y empleabilidad | `AVG(0.6 * avg_score + 0.4 * employability_index * 10)` (puntos 0-10) | Nivel país; responde a escenario y filtros | Ref.: 7.0733 en base; mayor es mejor | Resume calidad global de la cartera filtrada. Responsable: Gestor de Convenios. Acción: priorizar alianzas. |
+| **Variación vs. Base** | Diferencia de países priorizados respecto al escenario base | `priorizados_actual - priorizados_base` (países) | Comparación entre escenario/simulación y `base` | Ref.: `0` en base y `test_2`; `+1` en `test_1` | Evidencia impacto de cambios de datos o umbrales. Responsable: Analista BI. Acción: auditar cambios. |

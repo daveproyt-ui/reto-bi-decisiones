@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#f8fafc"/>
+  <rect x="20" y="15" width="860" height="50" rx="8" fill="#0f172a"/>
+  <text x="40" y="45" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="bold">BecaRadar BI · Priorización de Destinos · Escenario Activo · Última Actualización</text>
+  <rect x="20" y="80" width="860" height="55" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="40" y="112" fill="#334155" font-family="sans-serif" font-size="13">Filtros OLAP: [Escenario v] | [Clasificación v] | [Facilidad Visa v] | [Score Mínimo] | [Restablecer]</text>
+  <rect x="20" y="150" width="160" height="70" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="35" y="180" fill="#64748b" font-family="sans-serif" font-size="11">KPI 1 · Evaluadas</text>
+  <text x="35" y="205" fill="#0f172a" font-family="sans-serif" font-size="18" font-weight="bold">6</text>
+  <rect x="195" y="150" width="160" height="70" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="210" y="180" fill="#065f46" font-family="sans-serif" font-size="11">KPI 2 · Priorizados</text>
+  <text x="210" y="205" fill="#047857" font-family="sans-serif" font-size="18" font-weight="bold">3</text>
+  <rect x="370" y="150" width="160" height="70" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="385" y="180" fill="#64748b" font-family="sans-serif" font-size="11">KPI 3 · Tasa Sel.</text>
+  <text x="385" y="205" fill="#0f172a" font-family="sans-serif" font-size="18" font-weight="bold">50.0%</text>
+  <rect x="545" y="150" width="160" height="70" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="560" y="180" fill="#64748b" font-family="sans-serif" font-size="11">KPI 4 · Índice Medio</text>
+  <text x="560" y="205" fill="#0f172a" font-family="sans-serif" font-size="18" font-weight="bold">7.07</text>
+  <rect x="720" y="150" width="160" height="70" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="735" y="180" fill="#64748b" font-family="sans-serif" font-size="11">KPI 5 · Var. vs Base</text>
+  <text x="735" y="205" fill="#0f172a" font-family="sans-serif" font-size="18" font-weight="bold">0</text>
+  <rect x="20" y="235" width="420" height="145" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="40" y="262" fill="#0f172a" font-family="sans-serif" font-size="13" font-weight="bold">Gráfico 1 · Barras Ordenadas (Priority Index)</text>
+  <rect x="460" y="235" width="420" height="145" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="480" y="262" fill="#0f172a" font-family="sans-serif" font-size="13" font-weight="bold">Gráfico 2 · Dispersión (Avg Score vs Empleabilidad)</text>
+  <rect x="20" y="395" width="540" height="115" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="40" y="422" fill="#0f172a" font-family="sans-serif" font-size="13" font-weight="bold">Gráfico 3 · Comparación de 3 Escenarios (Base / Cambio / Conservación)</text>
+  <rect x="575" y="395" width="305" height="115" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="595" y="422" fill="#0f172a" font-family="sans-serif" font-size="13" font-weight="bold">Simulador Interactivo (2 Umbrales)</text>
+  <rect x="20" y="525" width="540" height="80" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="40" y="555" fill="#0f172a" font-family="sans-serif" font-size="13" font-weight="bold">Tabla de Detalle por País (Clic -> Drill-down)</text>
+  <rect x="575" y="525" width="305" height="80" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="595" y="555" fill="#0f172a" font-family="sans-serif" font-size="13" font-weight="bold">Detalle Programas + Hallazgos</text>
+</svg>
